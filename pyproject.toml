@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mlx-debugger"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = ["mlx>=0.30", "numpy>=1.26"]
+description = "Full checkpoint diagnostics and local change maps for Apple MLX"
+
+[project.scripts]
+mlx-debug = "mlx_debugger:main"
+
+[tool.setuptools]
+py-modules = ["mlx_debugger"]

@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.egg-info/
+*.safetensors
+*.npz
+*.json
+.DS_Store
+build/
+dist/
+
+# Next.js tribute
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+!package.json
+!package-lock.json
+!tsconfig.json
